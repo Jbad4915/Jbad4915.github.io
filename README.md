@@ -4,4 +4,7 @@
     <meta charset="utf-8">
     <title>Hello</title>
   </head>
+  <body>
+    <p>Hello</p>
+  </body>
 </html>
