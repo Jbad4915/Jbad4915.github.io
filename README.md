@@ -9,7 +9,7 @@
     </style>
   </head>
   <body>
-    <p>Hi</p>
+    <a href = "#td"><p>Hi</p></a>
     <P>What's shaking? <br>
       This is amazing
     </P>
@@ -24,7 +24,7 @@
         <tbody>
           <tr>
             <td>Info 1</td>
-            <td>Info 2</td>
+            <td id = "td">Info 2</td>
           </tr>
         </tbody>
     </table>
