@@ -19,7 +19,7 @@
           <th>Column one</th>
           <th>Column two</th>
         </thead>
-        </tbody>
+        <tbody>
           <tr>Info 1</tr>
           <tr>Info 2</tr>
         </tbody>
