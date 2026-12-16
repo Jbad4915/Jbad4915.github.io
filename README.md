@@ -5,6 +5,7 @@
       p {
         font-family: serif;
         font-size: 100px;
+        color: white;
       }
 
       body {
