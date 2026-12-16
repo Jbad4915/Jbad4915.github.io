@@ -9,7 +9,7 @@
     </style>
   </head>
   <body>
-    <a href = "#td"><p>Hi</p></a>
+    <a href = "#td" target = "_blank"><p>Hi</p></a>
     <P>What's shaking? <br>
       This is amazing
     </P>
