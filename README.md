@@ -16,12 +16,12 @@
 
     <table>
         <thead>
-          <th>Column one</th>
-          <th>Column two</th>
+          <tr>Column one</th>
+          <tr>Column two</th>
         </thead>
         <tbody>
-          <tr>Info 1</tr>
-          <tr>Info 2</tr>
+          <td>Info 1</tr>
+          <td>Info 2</tr>
         </tbody>
     </table>
   </body>
