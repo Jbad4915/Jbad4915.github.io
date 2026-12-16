@@ -7,8 +7,8 @@
         font-size: 100px;
       }
 
-      #td {
-        background-color: rgb(0,0,0);
+      body {
+        background-color: black;
       }
     </style>
   </head>
