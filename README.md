@@ -14,6 +14,7 @@
 
       .text {
         border: 10px solid red;
+        margin: 10px auto;
       }
     </style>
   </head>
