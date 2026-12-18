@@ -15,8 +15,8 @@
       .text {
         border: 10px solid red;
         margin: 10px auto;
-        width: auto;
-        height: auto;
+        width: 20%;
+        height: 75%;
       }
     </style>
   </head>
