@@ -14,21 +14,13 @@
 
       .text {
         border: 10px solid red;
-        margin: 10px auto;
-        width: fit-content;
         height: 90px;
-        position: absolute;
-        top: 25%;
-        right: 50%;
+        float: left;
       }
     </style>
   </head>
   <body>
     <a href = "#td" target = "_blank"><p>Hi</p></a>
-    <P>What's shaking? <br>
-      This is amazing
-    </P>
-
     <div class = "text">   
         <table>
           <thead>
@@ -45,5 +37,8 @@
           </tbody>
         </table>
     </div>
+    <P>What's shaking? <br>
+      This is amazing
+    </P>
   </body>
 </html>
