@@ -11,6 +11,10 @@
       body {
         background-color: black;
       }
+
+      .text {
+        border: 10px solid red;
+      }
     </style>
   </head>
   <body>
@@ -19,19 +23,21 @@
       This is amazing
     </P>
 
-    <table>
-        <thead>
-          <tr>
-            <th>Column one</th>
-            <th>Column two</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Info 1</td>
-            <td id = "td">Info 2</td>
-          </tr>
-        </tbody>
-    </table>
+    <div class = "text">   
+        <table>
+          <thead>
+            <tr>
+              <th>Column one</th>
+              <th>Column two</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Info 1</td>
+              <td id = "td">Info 2</td>
+            </tr>
+          </tbody>
+        </table>
+    </div>
   </body>
 </html>
