@@ -14,6 +14,7 @@
 
       .text {
         border: 10px solid red;
+        margin-right: 50px;
         height: 90px;
         float: left;
       }
