@@ -16,7 +16,7 @@
         border: 10px solid red;
         margin: 10px auto;
         width: fit-content;
-        height: 150x;
+        height: 100px;
       }
     </style>
   </head>
