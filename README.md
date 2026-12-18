@@ -19,7 +19,7 @@
         height: 90px;
         position: absolute;
         top: 50%;
-        right: 50%;
+        right: 10%;
       }
     </style>
   </head>
