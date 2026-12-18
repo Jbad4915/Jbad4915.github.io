@@ -17,6 +17,9 @@
         margin: 10px auto;
         width: fit-content;
         height: 90px;
+        position: absolute;
+        top: 100px;
+        right: 100px;
       }
     </style>
   </head>
