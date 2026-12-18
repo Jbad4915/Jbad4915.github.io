@@ -17,7 +17,7 @@
         margin: 10px auto;
         padding: 0px;
         width: 20%;
-        height: 50%;
+        height: 20px;
       }
     </style>
   </head>
