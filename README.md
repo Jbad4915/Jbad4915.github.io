@@ -18,8 +18,8 @@
         width: fit-content;
         height: 90px;
         position: absolute;
-        top: 50%;
-        right: 10%;
+        top: 10%;
+        right: 50%;
       }
     </style>
   </head>
