@@ -36,6 +36,6 @@
     <p>What else can I do.......... <br>
     This image is so perfect it must be viewed right here, to be exact: <img id = "nerdy-2" src = "https://i1.sndcdn.com/artworks-Q61q2IpGG3x0QvIQ-FRIyHw-t1080x1080.jpg" alt = "nerd-emoji" height = 100px> </p>
     <p>Recursion mayhaps?</p>
-    <iframe src="https://jbad4915.github.io/" title = "The website itself" width = 900 height = 900>
+    <a href = "https://jbad4915.github.io/" target = "_blank"> <iframe src="https://jbad4915.github.io/" title = "The website itself" width = 900 height = 900> </a>
   </body>
 </html>
