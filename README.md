@@ -4,7 +4,7 @@
     <style>
       p {
         font-family: cursive;
-        font-size: 100px;
+        font-size: 50px;
         color: white;
       }
 
@@ -22,7 +22,8 @@
   </head>
   <body>
     <p>Hi, <strong>Jaynome</strong> <br>
-      Missed you a lot today, but excited over your return.
+      Missed you a lot today, but excited over your return. <br>
+      Let's see what kewl things I can do.
     </p>
   </body>
 </html>
