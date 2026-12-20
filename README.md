@@ -37,6 +37,7 @@
     This image is so perfect it must be viewed right here, to be exact: <a href = "https://jbad4915.github.io/" target = "_blank">  <img id = "nerdy-2" src = "https://i1.sndcdn.com/artworks-Q61q2IpGG3x0QvIQ-FRIyHw-t1080x1080.jpg" alt = "nerd-emoji" height = 100px> </a> </p>
     <p>Recursion mayhaps?</p>
     <iframe src="https://jbad4915.github.io/" title = "The website itself" width = 900 height = 900>
-    <p>There is a secret link on the page..... Very hush-shush</p>
+    <p> No recursion :/<br>
+      There is a secret link on the page..... Very hush-shush</p>
   </body>
 </html>
