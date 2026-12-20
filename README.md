@@ -33,5 +33,6 @@
     <p>I like that..... <br>
     Let's frame it!</p>
     <img class = "nerdy" src = "https://i1.sndcdn.com/artworks-Q61q2IpGG3x0QvIQ-FRIyHw-t1080x1080.jpg" alt = "nerd-emoji" height = 100px> 
+    <p>What else can I do..........</p>
   </body>
 </html>
