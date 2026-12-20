@@ -8,6 +8,10 @@
         color: white;
       }
 
+      .nerdy {
+        border: 10px ridge red;
+      }
+      
       body {
         background-color: black;
       }
@@ -26,5 +30,8 @@
       Let's see what kewl things I can do.
     </p>
     <img src = "https://i1.sndcdn.com/artworks-Q61q2IpGG3x0QvIQ-FRIyHw-t1080x1080.jpg" alt = "nerd-emoji" height = 100px>
+    <p>I like that..... <br>
+    Let's frame it!</p>
+    <img class = "nerdy" src = "https://i1.sndcdn.com/artworks-Q61q2IpGG3x0QvIQ-FRIyHw-t1080x1080.jpg" alt = "nerd-emoji" height = 100px> 
   </body>
 </html>
