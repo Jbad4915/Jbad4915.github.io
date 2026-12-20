@@ -13,7 +13,7 @@
       }
 
       #nerdy-2 {
-        position: fixed;
+        position: absolute;
       }
       
       body {
