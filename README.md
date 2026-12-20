@@ -11,10 +11,6 @@
       #nerdy-1 {
         border: 10px ridge red;
       }
-
-      #nerdy-2 {
-        position: absolute;
-      }
       
       body {
         background-color: black;
@@ -38,8 +34,8 @@
     Let's frame it!</p>
     <img id = "nerdy-1" src = "https://i1.sndcdn.com/artworks-Q61q2IpGG3x0QvIQ-FRIyHw-t1080x1080.jpg" alt = "nerd-emoji" height = 100px> 
     <p>What else can I do.......... <br>
-    This image is so perfect it must be viewed constantly <br>
-    right here to be exact: <img id = "nerdy-2" src = "https://i1.sndcdn.com/artworks-Q61q2IpGG3x0QvIQ-FRIyHw-t1080x1080.jpg" alt = "nerd-emoji" height = 100px> </p>
-    <p>Test</p>
+    This image is so perfect it must be viewed right here, to be exact: <img id = "nerdy-2" src = "https://i1.sndcdn.com/artworks-Q61q2IpGG3x0QvIQ-FRIyHw-t1080x1080.jpg" alt = "nerd-emoji" height = 100px> </p>
+    <p>Recursion mayhaps?</p>
+    <iframe src="https://jbad4915.github.io/" title = "The website itself">
   </body>
 </html>
