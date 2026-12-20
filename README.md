@@ -11,12 +11,6 @@
       #nerdy-1 {
         border: 10px ridge red;
       }
-
-      #nerdy-2 {
-        position: fixed;
-        bottom: 50%;
-        right: 50%;
-      }
       
       body {
         background-color: black;
