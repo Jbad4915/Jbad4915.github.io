@@ -25,6 +25,6 @@
       Missed you a lot today, but excited over your return. <br>
       Let's see what kewl things I can do.
     </p>
-    <img href = "https://i1.sndcdn.com/artworks-Q61q2IpGG3x0QvIQ-FRIyHw-t1080x1080.jpg" alt = "nerd-emoji" height = 100px>
+    <img src = "https://i1.sndcdn.com/artworks-Q61q2IpGG3x0QvIQ-FRIyHw-t1080x1080.jpg" alt = "nerd-emoji" height = 100px>
   </body>
 </html>
