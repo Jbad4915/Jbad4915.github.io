@@ -3,7 +3,7 @@
     <meta charset = "UTF-8">
     <style>
       p {
-        font-family: monospace;
+        font-family: cursive;
         font-size: 100px;
         color: white;
       }
