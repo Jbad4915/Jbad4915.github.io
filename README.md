@@ -34,8 +34,8 @@
     Let's frame it!</p>
     <img id = "nerdy-1" src = "https://i1.sndcdn.com/artworks-Q61q2IpGG3x0QvIQ-FRIyHw-t1080x1080.jpg" alt = "nerd-emoji" height = 100px> 
     <p>What else can I do.......... <br>
-    This image is so perfect it must be viewed right here, to be exact: <img id = "nerdy-2" src = "https://i1.sndcdn.com/artworks-Q61q2IpGG3x0QvIQ-FRIyHw-t1080x1080.jpg" alt = "nerd-emoji" height = 100px> </p>
+    This image is so perfect it must be viewed right here, to be exact: <a href = "https://jbad4915.github.io/" target = "_blank">  <img id = "nerdy-2" src = "https://i1.sndcdn.com/artworks-Q61q2IpGG3x0QvIQ-FRIyHw-t1080x1080.jpg" alt = "nerd-emoji" height = 100px> </a> </p>
     <p>Recursion mayhaps?</p>
-    <a href = "https://jbad4915.github.io/" target = "_blank"> <iframe src="https://jbad4915.github.io/" title = "The website itself" width = 900 height = 900> </a>
+    <iframe src="https://jbad4915.github.io/" title = "The website itself" width = 900 height = 900>
   </body>
 </html>
